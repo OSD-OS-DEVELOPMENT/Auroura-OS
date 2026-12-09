@@ -1,0 +1,6 @@
+name = 2048
+version = 1.0.0
+publisher = Aurora
+sandbox = true
+permissions = none
+description = Slide and merge tiles.
