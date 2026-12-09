@@ -1,0 +1,8 @@
+Versioned components
+====================
+bootloader    0.4.0   Boot/BIOS
+kernel        0.4.0   System/Kernel
+drivers       0.4.0   System/Drivers  (ps2, ata)
+filesystem   1.0.0   System/FileSystem (AuroraFS)
+shell         0.4.0   System/Shell (compositor, window manager, Start, Setup)
+assets        0.4.0   System/Assets

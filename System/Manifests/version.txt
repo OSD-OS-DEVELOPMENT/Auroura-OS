@@ -1,0 +1,4 @@
+Aurora OS 0.4
+Channel: preview
+Kernel: aurora-x86 0.4.0
+Filesystem: AuroraFS 1
