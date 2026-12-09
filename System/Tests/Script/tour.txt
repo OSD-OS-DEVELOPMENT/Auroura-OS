@@ -1,0 +1,40 @@
+# Aurora OS guided tour - produces the screenshots in docs/
+wait 400
+shot docs/01-lock.ppm
+key enter
+shot docs/02-login.ppm
+key enter
+wait 300
+shot docs/03-desktop.ppm
+key alt+left
+click 488 744
+key alt+right
+click 584 744
+type neofetch
+key enter
+type calc 12*(3+4)
+key enter
+click 440 744
+type 12 times (3+4) / 8
+key enter
+wait 900
+type what can you do
+key enter
+wait 900
+shot docs/04-multitasking.ppm
+key win
+type fil
+shot docs/05-start-search.ppm
+key esc
+key win
+shot docs/06-start-menu.ppm
+key esc
+click 632 744
+shot docs/07-settings.ppm
+click 200 350
+shot docs/08-privacy.ppm
+click 200 270
+click 620 340
+click 485 467
+click 585 660
+shot docs/09-light-theme.ppm

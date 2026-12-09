@@ -1,0 +1,14 @@
+# installed disk: SYSTEM deletes a boot file -> stop screen, deletion is flushed to disk
+wait 400
+key enter
+type pw1
+key enter
+wait 600
+set_devmode 1
+open_system
+wait 500
+expect_title SYSTEM
+type rm /Boot/boot.cfg
+key enter
+wait 3600
+expect_bsod

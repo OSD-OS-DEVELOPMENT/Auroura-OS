@@ -1,0 +1,13 @@
+# SYSTEM deletes the kernel image: it is really zeroed on disk
+wait 400
+key enter
+type pw1
+key enter
+wait 600
+set_devmode 1
+open_system
+wait 500
+type rm /System/Kernel/aurora.kernel
+key enter
+wait 3600
+expect_bsod

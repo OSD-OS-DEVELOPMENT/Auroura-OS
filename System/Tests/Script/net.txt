@@ -1,0 +1,10 @@
+# network stack against the simulated network: DHCP, ARP, DNS, ICMP, TCP/HTTP
+wait 600
+key enter
+key enter
+wait 600
+expect_netup
+expect_dns example.com 93.184.216.34
+expect_dns 10.1.2.3 10.1.2.3
+expect_ping example.com
+expect_http example.com / Hello from the simulated Aurora web server

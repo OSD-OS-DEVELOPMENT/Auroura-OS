@@ -1,0 +1,27 @@
+wait 400
+shot ProgramData/Cache/p1_welcome.ppm
+click 420 607
+shot ProgramData/Cache/p2_license.ppm
+click 330 568
+click 850 620
+shot ProgramData/Cache/p3_disk.ppm
+click 500 215
+click 330 568
+shot ProgramData/Cache/p3b_disk_sel.ppm
+click 850 620
+click 400 228
+type Alex
+click 400 350
+type pw1
+click 400 412
+type pw1
+shot ProgramData/Cache/p4_account.ppm
+click 850 620
+wait 400
+shot ProgramData/Cache/p5_installing.ppm
+wait 4000
+shot ProgramData/Cache/p6_done.ppm
+expect_user Alex
+expect_path /Users/Alex/Documents/Welcome.txt
+expect_path /WindowsApps
+expect_path /Program Files/Lumi/manifest.txt

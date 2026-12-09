@@ -1,0 +1,12 @@
+# installed disk: OSDATA inside System breaks the next boot
+wait 400
+key enter
+type pw1
+key enter
+wait 600
+open_system
+wait 500
+type DEV/CREATEFILE/OSDATA//System
+key enter
+wait 300
+expect_path /System/OSDATA

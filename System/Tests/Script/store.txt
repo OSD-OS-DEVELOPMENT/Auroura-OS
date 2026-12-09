@@ -1,0 +1,6 @@
+wait 300
+key enter
+key enter
+key alt+f4
+click 656 744
+shot ProgramData/Cache/st1.ppm

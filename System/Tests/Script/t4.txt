@@ -1,0 +1,20 @@
+key enter
+key enter
+key alt+f4
+click 632 744
+click 160 290
+shot build/s_acc0.ppm
+click 400 392
+type 1234
+click 770 392
+shot build/s_acc1.ppm
+key win+l
+shot build/s_locked.ppm
+key enter
+type 99
+key enter
+shot build/s_wrongpw.ppm
+type 1234
+key enter
+wait 200
+shot build/s_back.ppm

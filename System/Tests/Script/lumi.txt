@@ -1,0 +1,26 @@
+# Lumi intent engine (direct, no UI)
+wait 400
+key enter
+key enter
+wait 500
+expect_lumi what is 15% of 80 => 12
+expect_lumi 10 km to miles => 6.213
+expect_lumi convert 72 f to c => 22.222
+expect_lumi 100 c in f => 212
+expect_lumi 5 kg in lb => 11.023
+expect_lumi 2+2*8 => 18
+expect_lumi 12 times (3+4) / 8 => 10.5
+expect_lumi set a timer for 5 minutes => 5 minute
+expect_lumi remind me in 30 seconds to stretch => 30 second
+expect_lumi who am i => administrator
+expect_lumi list users => User
+expect_lumi opn the settngs => Opening Settings
+expect_lumi good morning => User
+expect_lumi what can you do => timers
+expect_lumi create folder Projects => Created
+expect_path /Users/User/Projects
+expect_lumi find welcome => Found
+expect_lumi storage => live session
+expect_lumi thanks => Anytime
+expect_lumi tell me a joke => 
+expect_lumi remove files => part of Aurora

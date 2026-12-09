@@ -1,0 +1,26 @@
+key enter
+key enter
+wait 200
+move 300 53
+down
+move 120 200
+move 0 300
+shot build/s_snap_preview.ppm
+up
+shot build/s_snapped.ppm
+click 488 744
+key alt+right
+shot build/s_two_snapped.ppm
+dblclick 760 60
+shot build/s_dblmax.ppm
+key alt+down
+click 584 744
+move 380 480
+shot build/s_cursor_resize.ppm
+click 600 300 2
+shot build/s_ctx.ppm
+key esc
+key win
+type calc
+shot build/s_start_search.ppm
+key esc

@@ -1,0 +1,7 @@
+# next boot: Startup Repair appears and removes OSDATA
+wait 600
+expect_recovery
+click 512 460
+wait 400
+expect_nopath /System/OSDATA
+expect_path /Boot/boot.cfg
