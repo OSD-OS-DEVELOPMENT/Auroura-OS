@@ -1,0 +1,6 @@
+name = Lumi
+version = 0.2.0
+publisher = Aurora
+entry = builtin:lumi
+description = On-device assistant. Rule based, offline, private.
+permissions = files
