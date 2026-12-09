@@ -1,0 +1,6 @@
+name = Monitor
+version = 1.0.0
+publisher = Aurora
+sandbox = true
+permissions = none
+description = Live CPU graph, memory use and task list.
