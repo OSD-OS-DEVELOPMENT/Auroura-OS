@@ -1,0 +1,6 @@
+name = Terminal
+version = 0.2.0
+publisher = Aurora
+entry = builtin:terminal
+description = Command shell with files, system and look-and-feel commands.
+permissions = files
