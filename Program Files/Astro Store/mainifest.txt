@@ -1,0 +1,6 @@
+name = Astro Store
+version = 0.2.0
+publisher = Aurora
+entry = builtin:store
+description = Install and remove apps.
+permissions = files
