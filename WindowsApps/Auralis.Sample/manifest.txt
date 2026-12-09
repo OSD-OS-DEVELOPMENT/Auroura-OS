@@ -1,0 +1,5 @@
+name = Sample
+version = 0.1.0
+sandbox = true
+permissions = none
+status = placeholder (no loader yet)
