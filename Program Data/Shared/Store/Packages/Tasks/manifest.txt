@@ -1,0 +1,6 @@
+name = Tasks
+version = 1.0.0
+publisher = Aurora
+sandbox = true
+permissions = files
+description = To-do list saved to Documents/Tasks.txt.
