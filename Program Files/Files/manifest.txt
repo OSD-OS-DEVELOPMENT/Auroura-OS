@@ -1,0 +1,6 @@
+name = Files
+version = 0.2.0
+publisher = Aurora
+entry = builtin:files
+description = Browse, create, rename and delete files and folders.
+permissions = files
