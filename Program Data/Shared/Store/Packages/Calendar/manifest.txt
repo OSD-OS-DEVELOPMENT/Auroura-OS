@@ -1,0 +1,6 @@
+name = Calendar
+version = 1.0.0
+publisher = Aurora
+sandbox = true
+permissions = none
+description = Month calendar with today highlighted.
