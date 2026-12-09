@@ -1,0 +1,9 @@
+Aurora roadmap
+---------------
+[x] ATA disk driver + persistent filesystem + Setup
+[ ] AHCI (SATA) and NVMe drivers
+[ ] UEFI boot
+[ ] USB keyboard / mouse / storage
+[ ] Preemptive multitasking + user mode
+[ ] App loader + WindowsApps sandbox
+[ ] Network stack (opt-in, off by default)

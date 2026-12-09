@@ -1,0 +1,18 @@
+Welcome to Aurora!
+
+This is a from-scratch operating system: its own bootloader, kernel,
+disk driver, filesystem, window manager and apps.
+
+Things to try
+  - Drag a window to the left or right screen edge to snap it.
+    Drag it to the top edge to maximize.
+  - Alt+Left / Alt+Right / Alt+Up snap or maximize, Alt+Down restores.
+  - Alt+Tab switches windows. Alt+F4 closes the active one.
+  - Press the Astro key (the Windows/Super key) or Ctrl+Esc for Start, then just type.
+  - Open the Astro Store from the taskbar to install Calculator, Paint, Monitor and Snake.
+  - Ask Lumi anything: "open terminal", "switch to light mode", "2+2*8".
+
+Folders
+  Boot, System, Program Files, WindowsApps, ProgramData, Users, VirtualMachines
+
+Privacy: no telemetry, no ads, no network stack. Nothing leaves this machine.
