@@ -1,0 +1,3 @@
+Driver: ata
+Version: 0.2.0
+ATA/IDE PIO disk driver, LBA28, up to 4 drives. AHCI and NVMe planned.
