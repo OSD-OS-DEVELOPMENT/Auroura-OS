@@ -1,0 +1,6 @@
+name = Paint
+version = 1.0.0
+publisher = Aurora
+sandbox = true
+permissions = none
+description = Draw with round brushes and a 16-colour palette.
