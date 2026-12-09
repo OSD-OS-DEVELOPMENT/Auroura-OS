@@ -1,0 +1,35 @@
+Aurora developer commands (SYSTEM account only; not shown by 'help')
+=====================================================================
+How to reach the SYSTEM account (on purpose, a few steps):
+  1. Sign in as an Administrator.
+  2. Settings > System > turn on Developer mode (asks for consent).
+  3. Terminal:   sudo psexec -s            (prints a one-time code)
+  4. Terminal:   sudo psexec --confirm <CODE> I-ACCEPT-THE-RISK
+  A red "Terminal - SYSTEM" window opens. Close it with 'exit'.
+
+Commands (type them in the SYSTEM terminal; letters are not case sensitive):
+  DEV/LIST                              list these commands
+  DEV/CREATEFILE/{NAME}//{LOCATION}     create an empty file          e.g. DEV/CREATEFILE/NOTE//Users/Alex/Documents
+  DEV/MKDIR/{NAME}//{LOCATION}          create a folder
+  DEV/DELETEFILE/{NAME}//{LOCATION}     delete a file or folder for good
+  DEV/READFILE/{NAME}//{LOCATION}       print a text file
+  DEV/COMPUTERPROBFIX                   repair: removes OSDATA, restores system files, clears lockouts, saves
+  DEV/INTEGRITY                         run the start-up integrity check now
+  DEV/BREAKBOOT                         delete /Boot/boot.cfg (next start goes to Startup Repair)
+  DEV/CRASH/{STOPCODE}                  show the blue stop screen with your own code
+  DEV/GRANTADMIN/{USER}                 make an account an administrator
+  DEV/REVOKEADMIN/{USER}                make an account a standard user (never the last admin)
+  DEV/RESETPASSWORD/{USER}              remove an account's password
+  DEV/UNLOCKSIGNIN                      clear the sign-in lockout
+  DEV/FLUSH                             write everything to disk now
+  DEV/NETRESET                          ask for a new DHCP lease
+  DEV/UAC/ON | DEV/UAC/OFF              turn User Account Control on or off
+  DEV/RAMINFO                           memory and file counts
+  DEV/REBOOT | DEV/POWEROFF             restart / shut down
+
+Special rule: a file called OSDATA created in the System folder (DEV/CREATEFILE/OSDATA//System)
+stops Aurora from starting normally: the next boot goes to Startup Repair. OSDATA anywhere else is harmless.
+DEV/COMPUTERPROBFIX or Startup Repair removes it.
+
+Warning: in the SYSTEM terminal rm / DEV/DELETEFILE on /System or /Boot is permanent. Deleting the
+kernel image zeroes it on disk; only the setup disc (Repair) can bring it back.
