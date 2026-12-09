@@ -1,0 +1,19 @@
+/* Aurora OS kernel image: flat binary loaded at 0x10000 by stage2 */
+ENTRY(_start)
+SECTIONS
+{
+    . = 0x10000;
+    .text : { *(.text.entry) *(.text .text.*) }
+    .rodata : { *(.rodata .rodata.*) }
+    .data : { *(.data .data.*) }
+    . = ALIGN(4);
+    __image_end = .;
+    . = ALIGN(16);
+    .bss : {
+        __bss_start = .;
+        *(.bss .bss.*) *(COMMON)
+        . = ALIGN(16);
+        __bss_end = .;
+    }
+    /DISCARD/ : { *(.comment) *(.eh_frame*) *(.note*) }
+}
