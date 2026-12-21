@@ -1,0 +1,8 @@
+# pretend an older Auroura is installed
+wait 400
+key enter
+type pw1
+key enter
+wait 800
+set_installed_version 0.4
+wait 300

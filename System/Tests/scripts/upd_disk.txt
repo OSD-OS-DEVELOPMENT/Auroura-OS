@@ -1,0 +1,15 @@
+# installed disk: download + AROUCODE, file saved in the disk's update region
+wait 400
+key enter
+type pw1
+key enter
+wait 800
+set_relay relay.test:80
+fake_release v0.6 ok ProgramData/Cache/upd/upd_ok.iso
+upd_check
+upd_wait
+expect_upd available
+upd_download
+upd_wait
+expect_upd ready
+expect_path /System/Updates/Auroura0.6.iso

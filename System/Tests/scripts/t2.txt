@@ -1,0 +1,36 @@
+key enter
+key enter
+wait 200
+key alt+f4
+click 488 744
+shot build/s_files.ppm
+key down
+key f2
+type renamed
+key enter
+shot build/s_files2.ppm
+click 584 744
+type neofetch
+key enter
+type calc 12*(3+4)
+key enter
+type echo hello > hi.txt
+key enter
+type cat hi.txt
+key enter
+type ls
+key enter
+shot build/s_term.ppm
+click 440 744
+type what time is it
+key enter
+wait 900
+type 12 times (3+4) / 8
+key enter
+wait 900
+type switch to light mode
+key enter
+wait 900
+shot build/s_lumi.ppm
+click 632 744
+shot build/s_settings.ppm

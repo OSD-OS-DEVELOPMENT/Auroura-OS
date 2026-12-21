@@ -1,0 +1,45 @@
+# live session: critical protection, SYSTEM unlock steps, deletion -> stop screen
+wait 600
+key enter
+key enter
+wait 600
+key alt+f4
+wait 400
+key win
+wait 300
+type Terminal
+key enter
+wait 500
+expect_app Terminal
+type sudo rm -r /System/Drivers
+key enter
+wait 400
+key enter
+wait 500
+expect_path /System/Drivers
+type sudo psexec -s
+key enter
+wait 400
+key enter
+wait 400
+expect_nopath /System/Nothing
+set_devmode 1
+type sudo psexec -s
+key enter
+wait 400
+key enter
+wait 500
+type_unlock
+key enter
+wait 400
+key enter
+wait 600
+expect_title SYSTEM
+type whoami
+key enter
+type rm -r /System/Drivers
+key enter
+wait 300
+expect_nopath /System/Drivers
+wait 3500
+expect_bsod

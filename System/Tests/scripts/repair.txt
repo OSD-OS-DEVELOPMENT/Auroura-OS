@@ -1,0 +1,4 @@
+# boot the install media on an installed disk: Setup offers Repair, which rewrites the kernel
+wait 600
+click 600 607
+wait 4500

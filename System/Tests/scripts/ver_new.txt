@@ -1,0 +1,6 @@
+wait 400
+key enter
+type pw1
+key enter
+wait 800
+expect_file /System/version.txt Auroura OS 0.5
