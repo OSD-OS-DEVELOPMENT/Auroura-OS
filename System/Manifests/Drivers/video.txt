@@ -1,3 +1,0 @@
-Driver: video
-Version: 0.2.0
-VESA/VBE linear framebuffer, 24/32 bpp, picked by stage 2.
