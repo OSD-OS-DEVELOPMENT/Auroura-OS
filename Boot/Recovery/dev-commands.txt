@@ -1,0 +1,44 @@
+Auroura developer commands (SYSTEM account only; not shown by 'help')
+=====================================================================
+How to reach the SYSTEM account (on purpose, a few steps):
+  1. Sign in as an Administrator.
+  2. Settings > System > turn on Developer mode (asks for consent).
+  3. Terminal:   sudo psexec -s            (prints a one-time code)
+  4. Terminal:   sudo psexec --confirm <CODE> I-ACCEPT-THE-RISK
+  A red "Terminal - SYSTEM" window opens. Close it with 'exit'.
+
+Commands (type them in the SYSTEM terminal; letters are not case sensitive):
+  DEV/LIST                              list these commands
+  DEV/CREATEFILE/{NAME}//{LOCATION}     create an empty file          e.g. DEV/CREATEFILE/NOTE//Users/Alex/Documents
+  DEV/MKDIR/{NAME}//{LOCATION}          create a folder
+  DEV/DELETEFILE/{NAME}//{LOCATION}     delete a file or folder for good
+  DEV/READFILE/{NAME}//{LOCATION}       print a text file
+  DEV/COMPUTERPROBFIX                   restore missing system files, clear lockouts, save (does NOT remove reserved files)
+  DEV/INTEGRITY                         run the start-up integrity check now
+  DEV/BREAKBOOT                         delete /Boot/boot.cfg (next start goes to Startup Repair)
+  DEV/CRASH/{STOPCODE}                  show the blue stop screen with your own code
+  DEV/GRANTADMIN/{USER}                 make an account an administrator
+  DEV/REVOKEADMIN/{USER}                make an account a standard user (never the last admin)
+  DEV/RESETPASSWORD/{USER}              remove an account's password
+  DEV/UNLOCKSIGNIN                      clear the sign-in lockout
+  DEV/FLUSH                             write everything to disk now
+  DEV/NETRESET                          ask for a new DHCP lease
+  DEV/UAC/ON | DEV/UAC/OFF              turn User Account Control on or off
+  DEV/RAMINFO                           memory and file counts
+  DEV/REBOOT | DEV/POWEROFF             restart / shut down
+
+Reserved file names: CON, NUL, OSDATA, SYSTEMCOMP
+-------------------------------------------------
+* Their icon is a question mark, and their type is "Unknown (system)".
+* Nobody can create them normally. Renaming a file to one of these names shows
+  "This file cannot be created on your system." and, when you click OK, DELETES the file you renamed.
+  Terminal (touch, mv, cp) refuses the same way.
+* DEV/CREATEFILE can create them in any folder. After you restart and sign in, Auroura shows the
+  blue stop screen 10-15 seconds later. Nothing can delete, move or rename the file: not an admin, not
+  SYSTEM, not DEV/DELETEFILE, not DEV/COMPUTERPROBFIX, not Auroura Defender.
+* The blue screen repeats on the next boots. After a few boots (3 stop screens, then the 4th start)
+  Startup Repair senses the files and deletes them, then Auroura starts normally again.
+* Choosing Startup Repair by hand, or Setup > Repair, also removes them.
+
+Warning: in the SYSTEM terminal rm / DEV/DELETEFILE on /System or /Boot is permanent. Deleting the
+kernel image zeroes it on disk; only the setup disc (Repair) can bring it back.

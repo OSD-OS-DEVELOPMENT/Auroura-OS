@@ -1,0 +1,6 @@
+name = Converter
+version = 1.0.0
+publisher = Auroura
+sandbox = true
+permissions = none
+description = Convert length, mass, volume, speed, temperature and data.

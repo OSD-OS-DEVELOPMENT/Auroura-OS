@@ -1,0 +1,6 @@
+name = Snake
+version = 1.0.0
+publisher = Auroura
+sandbox = true
+permissions = none
+description = Classic Snake game.

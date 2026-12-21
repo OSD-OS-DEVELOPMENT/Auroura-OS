@@ -1,0 +1,6 @@
+name = TicTacToe
+version = 1.0.0
+publisher = Auroura
+sandbox = true
+permissions = none
+description = Tic-Tac-Toe against a computer that never loses.

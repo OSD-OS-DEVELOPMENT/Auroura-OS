@@ -1,0 +1,6 @@
+name = Clock
+version = 1.0.0
+publisher = Auroura
+sandbox = true
+permissions = none
+description = Clock face, stopwatch and timer with notifications.
