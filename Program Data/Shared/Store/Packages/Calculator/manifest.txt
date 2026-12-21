@@ -1,6 +1,0 @@
-name = Calculator
-version = 1.0.0
-publisher = Aurora
-sandbox = true
-permissions = none
-description = Calculator with keyboard input and decimal maths.
