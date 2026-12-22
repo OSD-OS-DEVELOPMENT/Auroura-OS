@@ -1,0 +1,11 @@
+# every boot with a reserved file: sign in, then a blue screen 10-15 s later
+wait 400
+key enter
+type pw1
+key enter
+wait 600
+expect_path /Users/Alex/Documents/OSDATA
+wait 9000
+expect_noapp __nothing__
+wait 7000
+expect_bsod

@@ -1,0 +1,9 @@
+# after a reboot the downloaded update is still there; deleting it wipes it
+wait 400
+key enter
+type pw1
+key enter
+wait 800
+expect_path /System/Updates/Auroura0.7.iso
+upd_delete
+expect_nopath /System/Updates/Auroura0.7.iso

@@ -1,0 +1,68 @@
+# .adm files: notice on creation, enrollment only from the SYSTEM terminal
+wait 600
+key enter
+key enter
+wait 800
+key alt+f4
+wait 300
+key win
+wait 300
+type Terminal
+key enter
+wait 500
+expect_dm 0
+type touch /Users/User/Documents/policy.adm
+key enter
+wait 500
+expect_msgbox Created file. Your device is not enrolled for a Device Management Program.
+expect_msgbox type 'sudo set device managment' and you are done.
+shot ProgramData/Cache/adm_popup.ppm
+key enter
+wait 300
+expect_nomsgbox
+# an ordinary terminal may not enroll
+type set device managment
+key enter
+wait 200
+expect_dm 0
+# the SYSTEM terminal can (with or without sudo; both spellings)
+open_system
+wait 500
+type sudo set device managment
+key enter
+wait 300
+expect_dm 1
+type touch /Users/User/Documents/second.adm
+key enter
+wait 500
+expect_nomsgbox
+type admctl
+key enter
+wait 200
+type set device management off
+key enter
+wait 200
+expect_dm 0
+type set device management
+key enter
+wait 200
+expect_dm 1
+# file types: other files never trigger the notice
+type touch /Users/User/Documents/pic.png
+key enter
+type touch /Users/User/Documents/table.csv
+key enter
+type touch /Users/User/Documents/page.html
+key enter
+type touch /Users/User/Documents/settings.cfg
+key enter
+wait 400
+expect_nomsgbox
+type exit
+key enter
+key win
+wait 300
+type Files
+key enter
+wait 600
+shot ProgramData/Cache/filetypes.ppm

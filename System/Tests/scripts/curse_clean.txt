@@ -1,0 +1,9 @@
+# afterwards Auroura boots normally again
+wait 400
+key enter
+type pw1
+key enter
+wait 600
+expect_user Alex
+wait 17000
+expect_nobsod

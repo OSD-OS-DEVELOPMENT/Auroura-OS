@@ -1,0 +1,5 @@
+# after a few boots Startup Repair senses the reserved file and deletes it
+wait 600
+expect_recovery
+wait 3500
+expect_nopath /Users/Alex/Documents/OSDATA

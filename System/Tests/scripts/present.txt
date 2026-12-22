@@ -1,0 +1,41 @@
+# the shadow-diff presenter: after lots of UI activity the screen must match the back buffer exactly
+wait 600
+key enter
+key enter
+wait 800
+key alt+f4
+wait 300
+expect_fb_sync
+key win
+wait 300
+expect_fb_sync
+type Files
+key enter
+wait 600
+expect_fb_sync
+move 400 300
+move 420 330
+move 700 500
+expect_fb_sync
+drag 300 80 500 200
+wait 200
+expect_fb_sync
+key win
+wait 300
+type Terminal
+key enter
+wait 500
+expect_fb_sync
+type touch a.adm
+key enter
+wait 500
+expect_fb_sync
+key enter
+wait 300
+expect_fb_sync
+key alt+f4
+key alt+f4
+wait 400
+expect_fb_sync
+fuzz 300 9
+expect_fb_sync

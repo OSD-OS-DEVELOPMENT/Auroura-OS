@@ -1,0 +1,11 @@
+key enter
+key enter
+key alt+f4
+click 632 744
+click 160 212
+shot build/s_sys.ppm
+click 160 252
+shot build/s_priv.ppm
+click 488 744
+click 400 300 2
+shot build/s_filesctx.ppm

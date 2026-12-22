@@ -1,0 +1,21 @@
+# boot the installed disk, sign in, create a note, save it
+wait 400
+key enter
+type wrong
+key enter
+type pw1
+key enter
+wait 600
+expect_user Alex
+key alt+f4
+wait 400
+key win
+wait 300
+type Notes
+key enter
+wait 500
+expect_app Notes
+type persisted across reboot
+key ctrl+s
+wait 4000
+expect_file /Users/Alex/Documents/Untitled.txt persisted across reboot

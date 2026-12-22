@@ -1,0 +1,13 @@
+wait 500
+shot build/s_lock.ppm
+key enter
+shot build/s_login.ppm
+key enter
+wait 300
+shot build/s_desktop.ppm
+key win
+type files
+shot build/s_start_search.ppm
+key esc
+key win
+shot build/s_start.ppm

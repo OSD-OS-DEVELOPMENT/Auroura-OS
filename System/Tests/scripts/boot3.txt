@@ -1,0 +1,25 @@
+# second boot from the same disk: everything must still be there
+wait 400
+key enter
+type pw1
+key enter
+wait 600
+expect_user Alex
+expect_file /Users/Alex/Documents/Untitled.txt persisted across reboot
+expect_path /Program Files/Files/manifest.txt
+expect_path /WindowsApps
+key alt+f4
+wait 400
+key win
+wait 300
+type Terminal
+key enter
+wait 500
+expect_app Terminal
+type cat Documents/Untitled.txt
+key enter
+type lsblk
+key enter
+type free
+key enter
+shot ProgramData/Cache/b3_term.ppm

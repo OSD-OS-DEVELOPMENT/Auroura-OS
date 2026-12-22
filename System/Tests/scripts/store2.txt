@@ -1,0 +1,36 @@
+# Store: install through UAC, then the apps must be launchable
+wait 400
+key enter
+key enter
+wait 600
+key alt+f4
+wait 400
+key win
+wait 300
+type Astro
+key enter
+wait 500
+expect_app Astro Store
+key alt+f4
+wait 300
+key win
+wait 300
+type Lumi
+key enter
+wait 500
+expect_app Lumi
+type install paint
+key enter
+wait 1500
+key enter
+wait 1500
+expect_path /WindowsApps/Paint/manifest.txt
+type install paint
+key enter
+wait 1200
+key win
+wait 300
+type Paint
+key enter
+wait 500
+expect_app Paint
