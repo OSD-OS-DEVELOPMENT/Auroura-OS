@@ -1,6 +1,0 @@
-name = 2048
-version = 1.0.0
-publisher = Auroura
-sandbox = true
-permissions = none
-description = Slide and merge tiles.

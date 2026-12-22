@@ -1,6 +1,0 @@
-name = Minesweeper
-version = 1.0.0
-publisher = Auroura
-sandbox = true
-permissions = none
-description = Minesweeper: 9x9, 10 mines. The first click is always safe.

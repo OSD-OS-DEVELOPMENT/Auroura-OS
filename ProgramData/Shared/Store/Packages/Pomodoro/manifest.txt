@@ -1,6 +1,0 @@
-name = Pomodoro
-version = 1.0.0
-publisher = Auroura
-sandbox = true
-permissions = none
-description = Pomodoro timer with breaks and notifications.
