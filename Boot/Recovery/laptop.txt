@@ -1,0 +1,23 @@
+Booting Auroura 0.5 on a laptop
+=====================================
+Image:  Auroura0.5-usb.img   (a raw 2 MiB disk image: boot sector + loader + kernel)
+
+1. Write it to a USB stick (everything on the stick is erased)
+     Linux/macOS   sudo dd if=Auroura0.5-usb.img of=/dev/sdX bs=1M conv=fsync     (check sdX with lsblk first!)
+     Windows       Rufus -> select the image -> "DD Image" mode, or balenaEtcher
+2. BIOS/UEFI setup (F2, F10, F12 or Del at power on)
+     * Boot mode: Legacy / CSM / "BIOS". Auroura has no UEFI loader yet. A UEFI-only laptop cannot boot it.
+     * Secure Boot: off.      * USB boot: on; if offered, choose the "USB-HDD" entry for the stick.
+     * "USB legacy support": ON. This lets a USB keyboard/mouse work (the BIOS presents them as PS/2).
+3. Boot it. You get a live session (nothing is saved). Open Terminal and run:  dmesg   and   lspci
+   Take a photo of that output if something does not work: it names your exact hardware.
+
+What works on real hardware (written for it, NOT yet tested on any real laptop)
+  * Internal keyboard and touchpad: PS/2 (i8042), including a polling fallback if IRQs are not delivered.
+  * USB keyboards/mice only through the BIOS's PS/2 emulation. Auroura has no USB host-controller driver.
+  * Video: VBE framebuffer, up to 1280x1024. On a widescreen panel the picture may be scaled or have borders.
+  * Network: only an Intel PRO/1000 (e1000) Ethernet adapter. No Wi-Fi, no Bluetooth (no drivers).
+  * Disks: IDE/ATA only. Laptops with SATA in AHCI mode or NVMe drives are not visible, so you cannot install to them.
+    Some BIOSes have "SATA mode: Compatibility/IDE": then an install may work. The USB stick itself is not mounted.
+  * No power-off through ACPI yet (use the power button), no battery information.
+HID layer: a USB/I2C/Bluetooth transport is what is missing, not the HID decoding (see 'hid' in Terminal).
