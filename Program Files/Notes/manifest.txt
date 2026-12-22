@@ -1,6 +1,0 @@
-name = Notes
-version = 0.2.0
-publisher = Auroura
-entry = builtin:notes
-description = Plain text editor.
-permissions = files
