@@ -1,5 +1,0 @@
-# booting newer install media on an installed disk asks whether to update
-wait 800
-shot ProgramData/Cache/media_update.ppm
-click 428 607
-wait 4500

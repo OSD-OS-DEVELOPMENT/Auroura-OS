@@ -1,3 +1,0 @@
-Driver: input
-Version: 0.2.0
-PS/2 keyboard and mouse (IntelliMouse wheel). USB HID planned.
